@@ -1,0 +1,9 @@
+
+```txt
+venv/
+__pycache__/
+*.mp4
+*.avi
+*.pt
+*.pth
+*.log
